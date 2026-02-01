@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsSentinel | Crypto Editorial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="editorial-theme">
+    <div class="container">
+        <header class="newspaper-header">
+            <div class="top-meta">
+                <span>VOL. 2026.02.01</span>
+                <span class="center-tag">DECENTRALIZED INTELLIGENCE</span>
+                <span id="current-date">--:--:--</span>
+            </div>
+            <div class="main-title">
+                <h1>The News Sentinel</h1>
+            </div>
+            <nav class="category-nav">
+                <ul id="category-filters">
+                    <li class="active" data-cat="ALL">LATEST</li>
+                    <li data-cat="BTC">BITCOIN</li>
+                    <li data-cat="ETH">ETHEREUM</li>
+                    <li data-cat="ICO">ALTCOINS</li>
+                    <li data-cat="BLOCKCHAIN">BLOCKCHAIN</li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="news-layout">
+            <section class="breaking-news" id="highlight-news">
+                <!-- Highlighted article injected here -->
+                <div class="skeleton-highlight"></div>
+            </section>
+
+            <div class="news-secondary-container">
+                <section class="feed-column" id="news-feed">
+                    <!-- Feed articles injected here -->
+                    <div class="skeleton-entry"></div>
+                    <div class="skeleton-entry"></div>
+                    <div class="skeleton-entry"></div>
+                </section>
+
+                <aside class="sidebar">
+                    <div class="sidebar-box market-ticker">
+                        <h3>MARKET TICKER</h3>
+                        <div id="ticker-content" class="ticker-list">
+                            <!-- Real prices injected here -->
+                            <div class="ticker-loading">SYNCING_PRICES...</div>
+                        </div>
+                    </div>
+                    <div class="sidebar-box newsletter">
+                        <h3>CRYPTO DISPATCH</h3>
+                        <p>Receive the most critical on-chain intel daily.</p>
+                        <input type="email" placeholder="ENTER_IDENTIFIER">
+                        <button class="btn-primary">SUBSCRIBE</button>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="newspaper-footer">
+            <div class="footer-grid">
+                <div class="footer-copy">
+                    <p>&copy; 2026 NEWS SENTINEL. ALL RIGHTS RESERVED ON-CHAIN.</p>
+                </div>
+                <div class="footer-links">
+                    <span>TERMINAL</span> | <span>ARCHIVE</span> | <span>API_STATUS</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
